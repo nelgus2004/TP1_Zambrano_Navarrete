@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tareas Cloud</title>
+
+    <!-- Conexión con CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1>Lista de Tareas</h1>
+
+        <div class="entrada-tarea">
+            <input type="text" id="tareaInput" placeholder="Escribe una tarea">
+
+            <button onclick="agregarTarea()">
+                Agregar
+            </button>
+        </div>
+
+        <ul id="listaTareas"></ul>
+
+    </div>
+
+    <!-- Conexión con JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
